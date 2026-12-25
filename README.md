@@ -75,6 +75,7 @@
 
 ## Visualization Tools
 
+- **[Brain Atlas](https://cyoren.github.io/brain-atlas/)** - An interactive 3D brain atlas that renders published brain maps of disorders and behavior on one cortex and links each map to its paper and source files.
 - **[BrainGL](https://braingl.org/)** - A 3D brain visualization tool.
 - **[MRIcron](https://www.nitrc.org/projects/mricron/)** - A tool for visualizing medical imaging data.
 - **[nilearn](https://nilearn.github.io/)** - A Python library for statistical learning and visualizing neuroimaging data.
